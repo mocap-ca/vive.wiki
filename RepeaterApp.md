@@ -6,10 +6,10 @@ The data is sent out in a simple text, tab delimited format.  This is a placehol
 
 The data format is currently in the following form, where a square bracket is a numerical field indicating the number of items that will follow, and a curly bracket is a float field representing a numerical value (e.g. translation-x) and any text is a string field, e.g. the name of something.
 
-`[number of segments]`
-`SegmentName   [number of joints]  [number of markers]`
-`JointName  {tx} {ty} {tz} {rx} {ry} {rz} {rw}`
-`MarkerName {tx} {ty} {tz}`
+`[number of segments]
+SegmentName   [number of joints]  [number of markers]
+JointName  {tx} {ty} {tz} {rx} {ry} {rz} {rw}
+MarkerName {tx} {ty} {tz}`
 
 
 
