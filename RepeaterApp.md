@@ -11,6 +11,7 @@ The data format is currently in the following form, where a square bracket is a 
     JointName  {tx} {ty} {tz} {rx} {ry} {rz} {rw}
     MarkerName {tx} {ty} {tz}
 
+To test the repeater without access to a motion capture system, you can run the "stub" server which will create a dummy object and put some basic procedural animation.  You can connect to the repeater and confirm that the object moves in your scene.
 
 
 
