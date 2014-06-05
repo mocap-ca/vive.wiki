@@ -13,11 +13,9 @@ The future goals for this project is:
  - Develop or adopt tools and protocols to allow virtual spaces to overlap
  - Using observation and experimentation; explore new user experiences, interactivity and UI/UX language and protocols
 
-
-
 The system comprises of the following components:
- - Repeater Application - capture and distribute data 
- - Unity Player - r
+ - [[Repeater|RepeaterApp]] Application - capture and distributes realtime data.
+ - [[Unity Player|UnityPlayer]] - reads realtime data from Repeater and renders the virtual view for the user.
 
 The initial system was built using the following hardware and software:
  - 40 Camera Vicon Motion Capture for realtime mocap
