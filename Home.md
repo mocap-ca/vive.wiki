@@ -1,3 +1,5 @@
+![Oculus Rift Motion Capture](http://mocap.ca/vive/images/oculus2.jpg)
+
 VIVE - Very Immersive Virtual Experience
 Vive, La Revolution
 
