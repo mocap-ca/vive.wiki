@@ -1,0 +1,1 @@
+The repeater app reads data from capture devices and immediately passes 
