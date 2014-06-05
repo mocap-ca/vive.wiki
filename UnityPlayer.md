@@ -10,4 +10,16 @@ If the object is a segment of a joint as part of a character, it should named th
 
 A way to differentiate multiple characters or rigidbodies needs to be implemented.
 
-Communication to the Repeater can be done using TCP.  Alternatively if the Repeater is running on the same machine, 
+Communication to the Repeater can be done using TCP.  Alternatively if the Repeater is running on the same machine, communication can be done using a named pipe by enabling the "useLocal" parameter of MocapSocket.cs.
+
+The key commands for the repeater are:
+
+    ? - Show Help
+    1 - Reset Oculus
+    B - Zero Body
+    H - Zero Hands
+    F - Zero Feet
+    M - Show Markers
+    Y - Debug Data
+    C - Connect
+    D - Disconnect
