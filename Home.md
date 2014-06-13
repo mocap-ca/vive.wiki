@@ -27,3 +27,5 @@ The initial system was built using the following hardware and software:
 
 The system has been extended to support:
  - Naturalpoint (Motive) capture system
+
+[[Setting up the build environment|BuildEnvironment]]
