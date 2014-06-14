@@ -1,8 +1,10 @@
- - Download and install Microsoft Visual Studio Express
- - Download and install Qt (LGPL License)
- - (optional) Download and install Vicon Data Stream SDK
-    - rename Client.h to ViconStreamClient.h
- - (optional) Download and install Naturalpoint Motive SDK
+ - Download and install:
+    - Microsoft Visual Studio Express
+    - [Microsoft Standalone Debugging Tools for Windows (WinDbg)](http://msdn.microsoft.com/en-us/windows/hardware/hh852365) (optional)
+    - Qt (LGPL License)
+    - Vicon Data Stream SDK (optional - requires vicon login)
+       - rename Client.h to ViconStreamClient.h
+    - [Naturalpoint NatNet SDK](http://www.naturalpoint.com/optitrack/downloads/motive.html) (optional)
  - clone git repository
  - load Repeater.pro in Qt Creator
  - Set Library and headther 
